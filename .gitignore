@@ -1,0 +1,6 @@
+build/
+output/
+.env
+__pycache__/
+*.pyc
+assets/music.mp3
